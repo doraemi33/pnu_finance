@@ -797,7 +797,7 @@
     <nav class="tabs">
       <button type="button" class="tab-btn active" data-tab="ledger" onclick="switchTab('ledger')">수입·지출 장부</button>
       <button type="button" class="tab-btn" data-tab="monthly" onclick="switchTab('monthly')">월별 잔액·통계</button>
-      <button type="button" class="tab-btn" data-tab="event" onclick="switchTab('event')">행사 정산 계산기</button>
+      <button type="button" class="tab-btn admin-only" data-tab="event" onclick="switchTab('event')">행사 정산 계산기</button>
     </nav>
 
     <!-- 1. 수입·지출 장부 탭 -->
@@ -904,7 +904,7 @@
                   <th class="num">수입</th>
                   <th class="num">지출</th>
                   <th class="num">월말 잔액</th>
-                  <th>이미지</th>
+                  <th class="admin-only">이미지</th>
                 </tr>
               </thead>
               <tbody id="monthlyTableBody"></tbody>
@@ -924,8 +924,8 @@
         </div>
       </div>
 
-      <!-- 인스타 게시용 월별 결산 이미지 생성기 -->
-      <div class="card" id="instaSection">
+      <!-- 인스타 게시용 월별 결산 이미지 생성기 (관리자 전용) -->
+      <div class="card admin-only" id="instaSection">
         <div class="section-title">
           <span>인스타 게시용 월별 결산 이미지 (1080×1080)</span>
           <button type="button" class="primary small" onclick="downloadInstaImage()">PNG 저장</button>
@@ -1162,6 +1162,7 @@
       adminPassword = '';
       setAdminUI(false);
       resetForm();
+      switchTab('ledger');
       showToast('열람 전용 모드로 전환되었습니다.');
     }
 
@@ -1509,7 +1510,7 @@
           <td class="num text-income">+${formatWon(m.income)}</td>
           <td class="num text-expense">-${formatWon(m.expense)}</td>
           <td class="num" style="font-weight:800;">${formatWon(m.endBalance)}</td>
-          <td onclick="event.stopPropagation()">
+          <td class="admin-only" onclick="event.stopPropagation()">
             <button type="button" class="small" onclick="openInstaForMonth('${m.month}')">이미지</button>
           </td>
         </tr>

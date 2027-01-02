@@ -1125,6 +1125,257 @@
       }
     }
 
+
+    /* Account Switcher & Admin Alert Bar */
+    .account-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .account-pills {
+      display: inline-flex;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 3px;
+      gap: 3px;
+    }
+
+    .account-pill {
+      padding: 6px 13px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      border-radius: 4px;
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      cursor: pointer;
+    }
+
+    .account-pill.active {
+      background: var(--pnu-navy);
+      color: #ffffff;
+    }
+
+    .admin-alert-bar {
+      display: none;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+      padding: 11px 14px;
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-left: 4px solid var(--pnu-navy);
+      border-radius: 6px;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    body.is-admin .admin-alert-bar {
+      display: flex;
+    }
+
+    .alert-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      align-items: center;
+    }
+
+    .alert-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--pnu-blue-soft);
+      color: var(--pnu-navy);
+      border: 1px solid #cfe0f5;
+      cursor: pointer;
+    }
+
+    .alert-chip.warn {
+      background: #fff7ed;
+      color: #c2410c;
+      border-color: #fdba74;
+    }
+
+    .alert-chip.danger {
+      background: #fef2f2;
+      color: #b91c1c;
+      border-color: #fca5a5;
+    }
+
+    .alert-chip.ok {
+      background: var(--pnu-green-soft);
+      color: var(--pnu-green-dark);
+      border-color: #a7f3d0;
+    }
+
+    .code-tag {
+      display: inline-block;
+      font-family: "Consolas", "Courier New", monospace;
+      font-size: 0.74rem;
+      font-weight: 800;
+      padding: 1px 6px;
+      border-radius: 3px;
+      background: var(--pnu-blue-soft);
+      color: var(--pnu-navy);
+      border: 1px solid #cfe0f5;
+      margin-right: 4px;
+    }
+
+    .pm-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 4px;
+      background: #f1f5f9;
+      color: #475569;
+      border: 1px solid #e2e8f0;
+      white-space: nowrap;
+    }
+
+    .pm-badge.personal-unsettled {
+      background: #fef2f2;
+      color: #b91c1c;
+      border-color: #fca5a5;
+    }
+
+    .pm-badge.personal-settled {
+      background: #f0fdf4;
+      color: #15803d;
+      border-color: #bbf7d0;
+    }
+
+    .pm-badge.cash {
+      background: #fffbeb;
+      color: #b45309;
+      border-color: #fde68a;
+    }
+
+    .settle-box {
+      display: none;
+      margin-top: 8px;
+      padding: 9px 11px;
+      background: #fff7ed;
+      border: 1px solid #fdba74;
+      border-radius: 5px;
+      font-size: 0.8rem;
+      color: #9a3412;
+    }
+
+    .settle-box.show {
+      display: block;
+    }
+
+    .settle-box label {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      font-weight: 700;
+      cursor: pointer;
+      margin-bottom: 3px;
+    }
+
+    .audit-controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      margin-bottom: 14px;
+      padding: 12px;
+      background: var(--surface-alt);
+      border: 1px solid var(--border-light);
+      border-radius: 6px;
+    }
+
+    .audit-controls select {
+      width: auto;
+      min-width: 120px;
+    }
+
+    .audit-kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    .audit-kpi {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 12px 14px;
+    }
+
+    .audit-kpi .k-label {
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--text-muted);
+    }
+
+    .audit-kpi .k-val {
+      font-size: 1.15rem;
+      font-weight: 800;
+      margin-top: 3px;
+      color: var(--pnu-navy-deep);
+    }
+
+    .audit-checklist {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+
+    .audit-check-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      padding: 9px 11px;
+      border: 1px solid var(--border-light);
+      border-radius: 5px;
+      background: var(--surface-alt);
+      font-size: 0.82rem;
+      cursor: pointer;
+    }
+
+    .audit-check-item input {
+      width: auto;
+      margin-top: 3px;
+    }
+
+    .audit-check-item.checked {
+      background: var(--pnu-green-soft);
+      border-color: #bbf7d0;
+      color: #166534;
+    }
+
+    .tx-title-main {
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .tx-memo-sub {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    @media (max-width: 768px) {
+      .audit-kpi-grid { grid-template-columns: 1fr 1fr; }
+      .audit-checklist { grid-template-columns: 1fr; }
+    }
+
     /* Print / PDF Styles */
     @media print {
       body { background: #ffffff; padding: 0; }
@@ -1175,8 +1426,8 @@
       </div>
       <div class="header-actions">
         <button type="button" onclick="refreshData()">새로고침</button>
-        <button type="button" onclick="window.print()">인쇄/PDF</button>
-        <button type="button" onclick="exportCSV()">엑셀(CSV)</button>
+        <button type="button" class="admin-only" onclick="window.print()">인쇄/PDF</button>
+        <button type="button" class="admin-only" onclick="exportCSV()">엑셀(CSV)</button>
         <button type="button" class="primary" id="loginBtn" onclick="openLoginModal()">관리자 로그인</button>
         <button type="button" class="danger admin-only" id="logoutBtn" onclick="logoutAdmin()">관리자 로그아웃</button>
       </div>
@@ -1188,7 +1439,8 @@
     <div class="pnu-nav-inner">
       <nav class="tabs">
         <button type="button" class="tab-btn active" data-tab="ledger" onclick="switchTab('ledger')">수입·지출 장부</button>
-        <button type="button" class="tab-btn" data-tab="monthly" onclick="switchTab('monthly')">월별 잔액·통계</button>
+        <button type="button" class="tab-btn" data-tab="monthly" onclick="switchTab('monthly')">월별·분기별 요약</button>
+        <button type="button" class="tab-btn admin-only" data-tab="audit" onclick="switchTab('audit')">결산안 · 감사 대비</button>
         <button type="button" class="tab-btn admin-only" data-tab="event" onclick="switchTab('event')">행사 정산 계산기</button>
       </nav>
       <div class="nav-meta"><span id="lastUpdatedText"></span></div>
@@ -1202,6 +1454,22 @@
 
     <div class="loading-bar" id="loadingBar">
       <span>구글 시트에서 최신 장부를 불러오는 중...</span>
+    </div>
+
+    <!-- 재정국장 전용 실시간 알림 바 (로그인 후 표시) -->
+    <div class="admin-alert-bar" id="adminAlertBar">
+      <div class="alert-chips" id="adminAlertChips"></div>
+      <button type="button" class="small" onclick="switchTab('audit')">결산안·감사 탭 바로가기</button>
+    </div>
+
+    <!-- 계좌 구분 전환 바 (학생회비 계좌 vs 별도 계좌) -->
+    <div class="account-bar" id="accountBar" style="display:none;">
+      <div class="account-pills">
+        <button type="button" class="account-pill active" data-acc="main" onclick="switchAccount('main')">학생회비 계좌</button>
+        <button type="button" class="account-pill" data-acc="separate" onclick="switchAccount('separate')">별도 계좌 (MT·행사)</button>
+        <button type="button" class="account-pill admin-only" data-acc="all" onclick="switchAccount('all')">전체 계좌</button>
+      </div>
+      <span style="font-size:0.78rem; color:var(--text-muted);" id="accountBarHint">세칙 제6조에 따라 학생회비와 참가비 별도 계좌를 분리해 공개합니다.</span>
     </div>
 
     <!-- 상단 통합 재정 요약 바 (3칸) -->
@@ -1234,6 +1502,19 @@
           </div>
           <form id="txForm" onsubmit="handleTxSubmit(event)">
             <input type="hidden" id="editId" value="" />
+            <div class="form-row">
+              <div class="form-group">
+                <label for="txAccount">계좌 구분</label>
+                <select id="txAccount" onchange="toggleSeparateAccountField()">
+                  <option value="main">학생회비 계좌</option>
+                  <option value="separate">별도 계좌 (MT·과잠·행사)</option>
+                </select>
+              </div>
+              <div class="form-group" id="txAccountLabelWrap" style="display:none;">
+                <label for="txAccountLabel">별도 계좌 행사명</label>
+                <input type="text" id="txAccountLabel" placeholder="예: 2027 상반기 MT" />
+              </div>
+            </div>
             <div class="form-group">
               <label>구분</label>
               <div class="type-toggle">
@@ -1249,9 +1530,13 @@
                 <input type="date" id="txDate" required />
               </div>
               <div class="form-group">
-                <label for="txCategory">분류</label>
-                <select id="txCategory"></select>
+                <label for="txCode">3자리 분류코드</label>
+                <input type="text" id="txCode" maxlength="3" pattern="[0-9]{3}" placeholder="예: 711" />
               </div>
+            </div>
+            <div class="form-group">
+              <label for="txCategory">사업분야 · 비목 (2027 세칙)</label>
+              <select id="txCategory" onchange="suggestCodeFromCategory()"></select>
             </div>
             <div class="form-group">
               <label for="txTitle">내용 (적요)</label>
@@ -1267,9 +1552,38 @@
                 <button type="button" onclick="document.getElementById('txAmount').value=''">지우기</button>
               </div>
             </div>
-            <div class="form-group">
-              <label for="txMemo">비고 (선택)</label>
-              <input type="text" id="txMemo" placeholder="영수증 번호, 담당자 등" />
+            <div class="form-row">
+              <div class="form-group">
+                <label for="txPaymentMethod">결제 수단</label>
+                <select id="txPaymentMethod" onchange="togglePersonalCardBox()">
+                  <option value="card">구매카드 (원칙)</option>
+                  <option value="transfer">계좌이체 (원칙)</option>
+                  <option value="personal">부원 개인카드 (14일 정산)</option>
+                  <option value="cash">현금 (운영위 승인)</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="txProofNote">증빙 유형</label>
+                <select id="txProofNote">
+                  <option value="기본 영수증">기본 영수증 (상호·사업자번호·금액)</option>
+                  <option value="상품 지급대장(서명)">상품 지급대장 (오프라인 서명)</option>
+                  <option value="온라인 지급확인증">온라인 지급확인증</option>
+                  <option value="이체확인증+통장사본">이체확인증 + 수령인 통장사본</option>
+                  <option value="현금영수증·직인">현금영수증 / 직인 영수증</option>
+                  <option value="통장 입출금내역">통장 입출금내역 (수입·이자)</option>
+                </select>
+              </div>
+            </div>
+            <div class="settle-box" id="personalSettleBox">
+              <label>
+                <input type="checkbox" id="txSettled" />
+                <span>지출일로부터 14일 이내 계좌이체 정산 완료</span>
+              </label>
+              <div>※ 개인카드 지출은 <b>영수증 + 이체확인증 + 수령인 통장사본</b> 3종 필수 (미준수 시 경고 1회)</div>
+            </div>
+            <div class="form-group" style="margin-top:10px;">
+              <label for="txMemo">비고 / 산출근거 (품목·단가·수량)</label>
+              <input type="text" id="txMemo" placeholder="예: 샌드위치 8,500원 × 100명 (제21조 범위 내)" />
             </div>
             <div class="form-group">
               <label>영수증 첨부 (사진 업로드 또는 이미지 URL)</label>
@@ -1291,7 +1605,7 @@
         <div class="card">
           <div class="section-title">
             <span style="display:inline-flex; align-items:center; gap:9px;">
-              <span>수입·지출 사용 내역</span>
+              <span id="ledgerCardTitle">수입·지출 사용 내역</span>
               <span class="major-dots" aria-hidden="true">
                 <i style="background:var(--on-green)"></i>
                 <i style="background:var(--on-yellow)"></i>
@@ -1303,37 +1617,41 @@
           </div>
           <div class="filter-bar">
             <select id="filterMonth" onchange="renderAll()">
-              <option value="all">전체 월</option>
+              <option value="all">전체 기간</option>
             </select>
             <select id="filterType" onchange="renderLedger()">
               <option value="all">수입 + 지출</option>
               <option value="income">수입만</option>
               <option value="expense">지출만</option>
             </select>
-            <select id="sortOrder" onchange="renderLedger()">
+            <select id="sortOrder" class="admin-only" onchange="renderLedger()">
               <option value="desc">최신 날짜순</option>
               <option value="asc">오래된 날짜순</option>
             </select>
-            <label class="receipt-filter-lbl">
+            <label class="receipt-filter-lbl admin-only">
               <input type="checkbox" id="filterReceiptOnly" onchange="renderLedger()" />
               영수증 있음만
             </label>
-            <input type="text" id="searchQuery" class="search-input" placeholder="내용·분류·비고 검색..." oninput="renderLedger()" />
+            <label class="receipt-filter-lbl admin-only">
+              <input type="checkbox" id="filterUnsettledOnly" onchange="renderLedger()" />
+              미정산 개인카드만
+            </label>
+            <input type="text" id="searchQuery" class="search-input" placeholder="내용·분류코드·비고 검색..." oninput="renderLedger()" />
           </div>
 
-          <!-- PC 테이블 -->
+          <!-- PC 테이블 (공개 뷰는 6칸 심플, 관리자 뷰는 결제·증빙·관리 추가) -->
           <div class="table-wrap desktop-ledger-table">
             <table>
               <thead>
                 <tr>
-                  <th>날짜</th>
-                  <th>구분</th>
+                  <th style="width:98px;">날짜</th>
+                  <th style="width:66px;">구분</th>
                   <th>분류</th>
-                  <th>내용</th>
+                  <th>내용 및 산출근거</th>
                   <th class="num">금액</th>
                   <th class="num">당시 잔액</th>
                   <th>영수증</th>
-                  <th>비고</th>
+                  <th class="admin-only">결제 · 증빙</th>
                   <th class="admin-only">관리</th>
                 </tr>
               </thead>
@@ -1430,6 +1748,83 @@
     </section>
 
     <!-- 3. 행사 차수별 정산 계산기 탭 (관리자 전용) -->
+    <!-- 2-2. 결산안 · 감사 대비 탭 (재정국장 관리자 전용) -->
+    <section id="tab-audit" class="tab-panel admin-only">
+      <div class="card">
+        <div class="section-title">
+          <span>공식 결산안 자동 집계 ([양식2, 3] 기준)</span>
+          <div style="display:flex; gap:6px; flex-wrap:wrap;">
+            <button type="button" class="small" onclick="copyAuditTSV()">한글/엑셀용 표 복사</button>
+            <button type="button" class="primary small" onclick="exportAuditCSV()">감사 제출용 CSV 저장</button>
+          </div>
+        </div>
+
+        <div class="audit-controls">
+          <select id="auditYear" onchange="renderAuditTab()"></select>
+          <select id="auditPeriod" onchange="renderAuditTab()">
+            <option value="Q1">1분기 (1~2월 · 공개 3/14)</option>
+            <option value="Q2">2분기 (3~6월 · 공개 7/14)</option>
+            <option value="Q3">3분기 (7~8월 · 공개 9/14)</option>
+            <option value="Q4">4분기 (9~12월 · 공개 다음해 1/14)</option>
+            <option value="H1">상반기 감사 (1~6월)</option>
+            <option value="H2">하반기 감사 (7~12월)</option>
+            <option value="ALL">연간 전체 (1~12월)</option>
+          </select>
+          <select id="auditAccount" onchange="renderAuditTab()">
+            <option value="main">학생회비 계좌</option>
+            <option value="separate">별도 계좌 (MT·행사)</option>
+          </select>
+          <span style="font-size:0.78rem; color:var(--text-muted);" id="auditPeriodMeta"></span>
+        </div>
+
+        <div class="audit-kpi-grid" id="auditKpiGrid"></div>
+
+        <h3 style="font-size:0.92rem; color:var(--pnu-navy-deep); margin:12px 0 8px;">1. 세입·세출 요약 (사업분야별)</h3>
+        <div class="table-wrap" style="margin-bottom:18px;">
+          <table>
+            <thead>
+              <tr>
+                <th>구분</th>
+                <th>코드대역 · 사업분야</th>
+                <th class="num">건수</th>
+                <th class="num">합계 금액</th>
+              </tr>
+            </thead>
+            <tbody id="auditSummaryBody"></tbody>
+          </table>
+        </div>
+
+        <h3 style="font-size:0.92rem; color:var(--pnu-navy-deep); margin:12px 0 8px;">2. 세부 결산내역 ([양식2, 3] 3번 표 형식 — 그대로 복사 가능)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>No</th>
+                <th>일시</th>
+                <th>코드</th>
+                <th>구분</th>
+                <th>세부내역(분류)</th>
+                <th>거래명</th>
+                <th class="num">수입</th>
+                <th class="num">지출</th>
+                <th class="num">잔액</th>
+                <th>비고</th>
+              </tr>
+            </thead>
+            <tbody id="auditDetailBody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="section-title">
+          <span>재정국장 감사·공개 필수 체크리스트</span>
+          <button type="button" class="small" onclick="resetAuditChecklist()">체크 초기화</button>
+        </div>
+        <div class="audit-checklist" id="auditChecklistWrap"></div>
+      </div>
+    </section>
+
     <section id="tab-event" class="tab-panel">
       <div class="card">
         <div class="section-title">
@@ -1549,15 +1944,57 @@
     const COUNCIL_NAME_KEY = 'pnu_acf_council_name_v1';
 
     const CATEGORIES = {
-      income: ['학생회비', '학교 지원금', '행사 참가비', '이월금', '기타 수입'],
-      expense: ['행사비', '간식·식비', '비품·인쇄', '지원금·경조사', '교통·운반', '기타 지출']
+      income: [
+        { label: '100 학생회비', code: '111' },
+        { label: '200 이월금', code: '211' },
+        { label: '300 사업수익 (참가비·부스)', code: '311' },
+        { label: '400 기타수익 (예금이자·후원·보조금)', code: '421' }
+      ],
+      expense: [
+        { label: '500 운영비 - 비품비', code: '511' },
+        { label: '500 운영비 - 인쇄비', code: '512' },
+        { label: '500 운영비 - 교통비', code: '513' },
+        { label: '500 운영비 - 임차비 (구독료 등)', code: '516' },
+        { label: '500 운영비 - 기타비', code: '517' },
+        { label: '600 정기사업비 - 비품비', code: '611' },
+        { label: '600 정기사업비 - 상품비', code: '614' },
+        { label: '600 정기사업비 - 기타비', code: '617' },
+        { label: '700 비정기사업비 - 상품비 (간식·경품)', code: '714' },
+        { label: '700 비정기사업비 - 비품비', code: '711' },
+        { label: '700 비정기사업비 - 인쇄비', code: '712' },
+        { label: '700 비정기사업비 - 지원비', code: '715' },
+        { label: '700 비정기사업비 - 임차비', code: '716' },
+        { label: '700 비정기사업비 - 기타비', code: '717' },
+        { label: '800 기타비용 - 기타비', code: '811' },
+        { label: '900 예비비 - 예비비', code: '911' }
+      ]
     };
+
+    const PAYMENT_LABELS = {
+      card: '구매카드',
+      transfer: '계좌이체',
+      personal: '개인카드',
+      cash: '현금(승인)'
+    };
+
+    const AUDIT_CHECKLIST_ITEMS = [
+      '계좌 실잔액과 장부 최종 잔액이 1원 단위까지 일치함 (예금이자·오입금 포함)',
+      '예산안과 결산안의 3자리 분류코드가 100% 일치함 (2인 교차 검수)',
+      '모든 지출 영수증에 상호명·사업자등록번호·금액 + 3자리 코드 기입 완료',
+      '개인카드 지출 건 14일 이내 계좌이체 + 영수증·이체확인증·통장사본 3종 확보',
+      '상품·간식·상금 지급 시 지급대장(서명) 또는 온라인 지급확인증 첨부 완료',
+      '별도 계좌(MT·과잠 등) 첫 입금 3일 이내 감사위원회 신고 및 별도 결산안 준비',
+      '분기 종료 후 14일 이내 회원 공개 완료 (3/14 · 7/14 · 9/14 · 다음해 1/14)',
+      '상·하반기 감사 제출 패키지(이메일 + 서면 3부, 소명인 학생회장단 최소 1인 포함)'
+    ];
+    const AUDIT_CHECK_KEY = 'pnu_on_audit_checks_v1';
 
     let transactions = [];
     let isAdmin = false;
     let adminPassword = '';
-    let pendingReceiptValue = ''; // 현재 폼에 첨부된 영수증 (data URL 또는 https URL)
+    let pendingReceiptValue = '';
     let statsYearInitialized = false;
+    let currentAccount = 'main'; // main | separate | all
 
     function isRemoteMode() {
       return APPS_SCRIPT_URL && APPS_SCRIPT_URL.trim().startsWith('http');
@@ -1605,7 +2042,7 @@
     }
 
     function switchTab(tabName) {
-      if (tabName === 'event' && !isAdmin) return;
+      if ((tabName === 'event' || tabName === 'audit') && !isAdmin) return;
       document.querySelectorAll('.tab-btn').forEach(btn => {
         btn.classList.toggle('active', btn.dataset.tab === tabName);
       });
@@ -1614,7 +2051,31 @@
       });
       if (tabName === 'monthly') {
         renderMonthlyStats();
+      } else if (tabName === 'audit') {
+        renderAuditTab();
       }
+    }
+
+    function switchAccount(acc) {
+      if (acc === 'all' && !isAdmin) acc = 'main';
+      currentAccount = acc;
+      document.querySelectorAll('.account-pill').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.acc === acc);
+      });
+      renderAll();
+    }
+
+    function updateAccountBarVisibility() {
+      const hasSeparate = transactions.some(t => (t.account || 'main') === 'separate');
+      const bar = document.getElementById('accountBar');
+      if (!bar) return;
+      bar.style.display = (isAdmin || hasSeparate) ? 'flex' : 'none';
+      if (!isAdmin && currentAccount === 'all') {
+        currentAccount = 'main';
+      }
+      document.querySelectorAll('.account-pill').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.acc === currentAccount);
+      });
     }
 
     // 빠른 금액 버튼
@@ -1730,8 +2191,11 @@
         badge.textContent = flag ? '관리자 ON' : '투명 공개 ON';
       }
       badge.classList.toggle('admin', flag);
-      renderLedger();
-      renderMonthlyStats();
+      if (!flag && currentAccount === 'all') currentAccount = 'main';
+      updateAccountBarVisibility();
+      renderAdminAlerts();
+      renderAll();
+      if (flag) renderAuditTab();
     }
 
     function openLoginModal() {
@@ -1814,7 +2278,13 @@
             ...t,
             date: normalizeDate(t.date),
             amount: Number(t.amount) || 0,
-            receipt: String(t.receipt || '')
+            receipt: String(t.receipt || ''),
+            account: String(t.account || 'main'),
+            accountLabel: String(t.accountLabel || ''),
+            code: String(t.code || ''),
+            paymentMethod: String(t.paymentMethod || 'card'),
+            settled: String(t.settled || ((t.paymentMethod === 'personal') ? 'N' : 'Y')),
+            proofNote: String(t.proofNote || '')
           }));
           if (data.updatedAt) {
             document.getElementById('lastUpdatedText').textContent = `· 기준 ${data.updatedAt}`;
@@ -1849,17 +2319,81 @@
       return await res.json();
     }
 
+    function toggleSeparateAccountField() {
+      const acc = document.getElementById('txAccount').value;
+      document.getElementById('txAccountLabelWrap').style.display = acc === 'separate' ? 'block' : 'none';
+    }
+
+    function togglePersonalCardBox() {
+      const pm = document.getElementById('txPaymentMethod').value;
+      const box = document.getElementById('personalSettleBox');
+      box.classList.toggle('show', pm === 'personal');
+    }
+
     function updateCategoryOptions(selectedVal) {
       const type = document.querySelector('input[name="txType"]:checked').value;
       const select = document.getElementById('txCategory');
       select.innerHTML = '';
-      CATEGORIES[type].forEach(cat => {
+      let matched = false;
+      CATEGORIES[type].forEach(item => {
         const opt = document.createElement('option');
-        opt.value = cat;
-        opt.textContent = cat;
-        if (selectedVal && selectedVal === cat) opt.selected = true;
+        opt.value = item.label;
+        opt.textContent = item.label;
+        opt.dataset.code = item.code;
+        if (selectedVal && selectedVal === item.label) {
+          opt.selected = true;
+          matched = true;
+        }
         select.appendChild(opt);
       });
+      // 기존 레거시 카테고리 값도 수정 시 유실되지 않도록 보존
+      if (selectedVal && !matched) {
+        const opt = document.createElement('option');
+        opt.value = selectedVal;
+        opt.textContent = selectedVal + ' (기존 분류)';
+        opt.selected = true;
+        select.appendChild(opt);
+      }
+      if (!selectedVal) suggestCodeFromCategory(true);
+    }
+
+    function suggestCodeFromCategory(forceIfEmpty) {
+      const select = document.getElementById('txCategory');
+      const codeInput = document.getElementById('txCode');
+      const opt = select.options[select.selectedIndex];
+      if (!opt || !opt.dataset.code) return;
+      if (!forceIfEmpty || !codeInput.value.trim()) {
+        codeInput.value = opt.dataset.code;
+      }
+    }
+
+    async function quickSettleTx(id) {
+      if (!isAdmin) return;
+      const tx = transactions.find(t => String(t.id) === String(id));
+      if (!tx) return;
+      const nextVal = tx.settled === 'Y' ? 'N' : 'Y';
+      try {
+        if (isRemoteMode()) {
+          setLoading(true);
+          const result = await sendRemoteAction({ action: 'settle', id, settled: nextVal });
+          if (!result.ok) {
+            // 구버전 Code.gs 폴백: update 액션으로 재시도
+            const fallback = await sendRemoteAction({ action: 'update', tx: { ...tx, settled: nextVal } });
+            if (!fallback.ok) {
+              alert(fallback.error || '정산 상태 변경에 실패했습니다.');
+              return;
+            }
+          }
+        }
+        tx.settled = nextVal;
+        saveLocalIfNeeded();
+        renderAll();
+        showToast(nextVal === 'Y' ? '개인카드 정산 완료로 표시했습니다.' : '미정산 상태로 되돌렸습니다.');
+      } catch (err) {
+        alert('정산 상태 변경 중 오류가 발생했습니다.');
+      } finally {
+        setLoading(false);
+      }
     }
 
     async function handleTxSubmit(e) {
@@ -1867,22 +2401,35 @@
       if (!isAdmin) return;
 
       const editId = document.getElementById('editId').value;
+      const account = document.getElementById('txAccount').value;
+      const accountLabel = account === 'separate' ? document.getElementById('txAccountLabel').value.trim() : '';
       const type = document.querySelector('input[name="txType"]:checked').value;
       const date = normalizeDate(document.getElementById('txDate').value);
+      const code = document.getElementById('txCode').value.trim();
       const category = document.getElementById('txCategory').value;
       const title = document.getElementById('txTitle').value.trim();
       const amount = Number(document.getElementById('txAmount').value);
+      const paymentMethod = document.getElementById('txPaymentMethod').value;
+      const settled = paymentMethod === 'personal'
+        ? (document.getElementById('txSettled').checked ? 'Y' : 'N')
+        : 'Y';
+      const proofNote = document.getElementById('txProofNote').value;
       const memo = document.getElementById('txMemo').value.trim();
 
       if (!date || !title || !amount || amount <= 0) {
         alert('날짜, 내용, 금액(1원 이상)을 올바르게 입력해주세요.');
         return;
       }
+      if (code && !/^\d{3}$/.test(code)) {
+        alert('분류코드는 3자리 숫자로 입력해주세요. (예: 511, 714)');
+        return;
+      }
 
       const txObj = {
         id: editId || ('tx_' + Date.now() + '_' + Math.random().toString(36).slice(2, 6)),
         type, date, category, title, amount, memo,
-        receipt: pendingReceiptValue || ''
+        receipt: pendingReceiptValue || '',
+        account, accountLabel, code, paymentMethod, settled, proofNote
       };
 
       const btn = document.getElementById('submitBtn');
@@ -1929,11 +2476,22 @@
       const tx = transactions.find(t => String(t.id) === String(id));
       if (!tx) return;
       document.getElementById('editId').value = tx.id;
+      document.getElementById('txAccount').value = tx.account || 'main';
+      toggleSeparateAccountField();
+      document.getElementById('txAccountLabel').value = tx.accountLabel || '';
       document.querySelector(`input[name="txType"][value="${tx.type}"]`).checked = true;
       updateCategoryOptions(tx.category);
       document.getElementById('txDate').value = normalizeDate(tx.date);
+      document.getElementById('txCode').value = tx.code || '';
       document.getElementById('txTitle').value = tx.title;
       document.getElementById('txAmount').value = tx.amount;
+      document.getElementById('txPaymentMethod').value = tx.paymentMethod || 'card';
+      togglePersonalCardBox();
+      document.getElementById('txSettled').checked = (tx.settled === 'Y');
+      const proofSelect = document.getElementById('txProofNote');
+      if (tx.proofNote && Array.from(proofSelect.options).some(o => o.value === tx.proofNote)) {
+        proofSelect.value = tx.proofNote;
+      }
       document.getElementById('txMemo').value = tx.memo || '';
 
       clearReceiptInput();
@@ -1978,24 +2536,121 @@
 
     function resetForm() {
       document.getElementById('editId').value = '';
+      document.getElementById('txAccount').value = currentAccount === 'separate' ? 'separate' : 'main';
+      toggleSeparateAccountField();
+      document.getElementById('txAccountLabel').value = '';
       document.getElementById('txTitle').value = '';
       document.getElementById('txAmount').value = '';
       document.getElementById('txMemo').value = '';
       document.getElementById('txDate').value = getTodayStr();
+      document.getElementById('txPaymentMethod').value = 'card';
+      togglePersonalCardBox();
+      document.getElementById('txSettled').checked = false;
+      document.getElementById('txProofNote').selectedIndex = 0;
+      suggestCodeFromCategory(false);
       clearReceiptInput();
       document.getElementById('formTitle').textContent = '내역 입력';
       document.getElementById('submitBtn').textContent = '내역 추가하기';
       document.getElementById('cancelEditBtn').style.display = 'none';
     }
 
-    function getSortedWithRunningBalance() {
+    function getQuarterKey(dateStr) {
+      const m = Number(dateStr.slice(5, 7));
+      const y = dateStr.slice(0, 4);
+      if (m <= 2) return `${y}-Q1`;
+      if (m <= 6) return `${y}-Q2`;
+      if (m <= 8) return `${y}-Q3`;
+      return `${y}-Q4`;
+    }
+
+    function matchesPeriodFilter(dateStr, filterVal) {
+      if (!filterVal || filterVal === 'all') return true;
+      if (filterVal.includes('-Q')) {
+        return getQuarterKey(dateStr) === filterVal;
+      }
+      return dateStr.startsWith(filterVal);
+    }
+
+    function getPersonalDaysLeft(dateStr) {
+      const d = new Date(dateStr + 'T00:00:00');
+      const deadline = new Date(d.getTime() + 14 * 86400000);
+      const today = new Date(getTodayStr() + 'T00:00:00');
+      return Math.ceil((deadline - today) / 86400000);
+    }
+
+    function getNextQuarterDeadlineInfo() {
+      const now = new Date();
+      const y = now.getFullYear();
+      const deadlines = [
+        { label: `${y - 1}년 4분기 결산 공개`, date: new Date(y, 0, 14) },
+        { label: `${y}년 1분기 결산 공개`, date: new Date(y, 2, 14) },
+        { label: `${y}년 2분기 결산 공개`, date: new Date(y, 6, 14) },
+        { label: `${y}년 3분기 결산 공개`, date: new Date(y, 8, 14) },
+        { label: `${y}년 4분기 결산 공개`, date: new Date(y + 1, 0, 14) }
+      ];
+      const today = new Date(y, now.getMonth(), now.getDate());
+      const next = deadlines.find(d => d.date >= today) || deadlines[deadlines.length - 1];
+      const diff = Math.ceil((next.date - today) / 86400000);
+      const m = next.date.getMonth() + 1;
+      const day = next.date.getDate();
+      return { label: next.label, dateStr: `${m}/${day}`, daysLeft: diff };
+    }
+
+    function renderAdminAlerts() {
+      const wrap = document.getElementById('adminAlertChips');
+      if (!wrap || !isAdmin) return;
+
+      const qInfo = getNextQuarterDeadlineInfo();
+      const unsettledPersonal = transactions.filter(t => t.type === 'expense' && t.paymentMethod === 'personal' && t.settled !== 'Y');
+      const missingReceipt = transactions.filter(t => t.type === 'expense' && !t.receipt);
+      const missingCode = transactions.filter(t => !t.code || !/^\d{3}$/.test(t.code));
+
+      const chips = [];
+      chips.push(`<span class="alert-chip ${qInfo.daysLeft <= 14 ? 'warn' : ''}" onclick="switchTab('audit')">📅 ${qInfo.label} (${qInfo.dateStr}) · D-${qInfo.daysLeft}</span>`);
+
+      if (unsettledPersonal.length > 0) {
+        const minDays = Math.min(...unsettledPersonal.map(t => getPersonalDaysLeft(normalizeDate(t.date))));
+        const urgencyText = minDays < 0 ? `기한 ${Math.abs(minDays)}일 초과!` : `최소 D-${minDays}`;
+        chips.push(`<span class="alert-chip danger" onclick="filterToUnsettled()">🚨 개인카드 미정산 ${unsettledPersonal.length}건 (${urgencyText})</span>`);
+      } else {
+        chips.push(`<span class="alert-chip ok">✓ 개인카드 미정산 0건</span>`);
+      }
+
+      if (missingReceipt.length > 0) {
+        chips.push(`<span class="alert-chip warn" onclick="switchTab('audit')">🧾 지출 영수증 미첨부 ${missingReceipt.length}건</span>`);
+      }
+      if (missingCode.length > 0) {
+        chips.push(`<span class="alert-chip" onclick="switchTab('audit')">#️⃣ 분류코드 미입력 ${missingCode.length}건</span>`);
+      }
+
+      wrap.innerHTML = chips.join('');
+    }
+
+    function filterToUnsettled() {
+      switchTab('ledger');
+      currentAccount = 'all';
+      updateAccountBarVisibility();
+      const cb = document.getElementById('filterUnsettledOnly');
+      if (cb) cb.checked = true;
+      renderAll();
+    }
+
+    function getSortedWithRunningBalance(accountOverride) {
+      const targetAcc = accountOverride !== undefined ? accountOverride : currentAccount;
       const sorted = [...transactions]
         .map(tx => ({
           ...tx,
           date: normalizeDate(tx.date),
           amount: Number(tx.amount) || 0,
-          receipt: String(tx.receipt || '')
+          receipt: String(tx.receipt || ''),
+          account: String(tx.account || 'main'),
+          accountLabel: String(tx.accountLabel || ''),
+          code: String(tx.code || ''),
+          paymentMethod: String(tx.paymentMethod || 'card'),
+          settled: String(tx.settled || ((tx.paymentMethod === 'personal') ? 'N' : 'Y')),
+          proofNote: String(tx.proofNote || '')
         }))
+        .filter(tx => targetAcc === 'all' ? true : tx.account === targetAcc)
         .sort((a, b) => {
           if (a.date !== b.date) return a.date.localeCompare(b.date);
           return String(a.id).localeCompare(String(b.id));
@@ -2010,15 +2665,37 @@
     function populateMonthFilter() {
       const select = document.getElementById('filterMonth');
       const prev = select.value;
-      const months = Array.from(new Set(transactions.map(t => normalizeDate(t.date).slice(0, 7)))).sort().reverse();
-      select.innerHTML = '<option value="all">전체 월</option>';
-      months.forEach(m => {
-        const opt = document.createElement('option');
-        opt.value = m;
-        opt.textContent = m.replace('-', '년 ') + '월';
-        select.appendChild(opt);
-      });
-      select.value = (prev === 'all' || months.includes(prev)) ? prev : 'all';
+      const scoped = getSortedWithRunningBalance();
+      const quarters = Array.from(new Set(scoped.map(t => getQuarterKey(t.date)))).sort().reverse();
+      const months = Array.from(new Set(scoped.map(t => t.date.slice(0, 7)))).sort().reverse();
+
+      select.innerHTML = '<option value="all">전체 기간</option>';
+      if (quarters.length > 0) {
+        const ogQ = document.createElement('optgroup');
+        ogQ.label = '분기별 (공개 기준)';
+        quarters.forEach(q => {
+          const opt = document.createElement('option');
+          opt.value = q;
+          const [y, qn] = q.split('-Q');
+          const rangeMap = { '1': '1~2월', '2': '3~6월', '3': '7~8월', '4': '9~12월' };
+          opt.textContent = `${y}년 ${qn}분기 (${rangeMap[qn]})`;
+          ogQ.appendChild(opt);
+        });
+        select.appendChild(ogQ);
+      }
+      if (months.length > 0) {
+        const ogM = document.createElement('optgroup');
+        ogM.label = '월별';
+        months.forEach(m => {
+          const opt = document.createElement('option');
+          opt.value = m;
+          opt.textContent = m.replace('-', '년 ') + '월';
+          ogM.appendChild(opt);
+        });
+        select.appendChild(ogM);
+      }
+      const validVals = ['all', ...quarters, ...months];
+      select.value = validVals.includes(prev) ? prev : 'all';
     }
 
     function renderSummaryCards() {
@@ -2027,49 +2704,79 @@
       const totalExpense = withBal.filter(t => t.type === 'expense').reduce((s, t) => s + t.amount, 0);
       const totalBalance = totalIncome - totalExpense;
 
+      const accName = currentAccount === 'separate' ? '별도 계좌' : (currentAccount === 'all' ? '전체 계좌 합산' : '학생회비 계좌');
       document.getElementById('totalBalance').textContent = formatWon(totalBalance);
-      document.getElementById('totalCountSub').textContent = `총 ${withBal.length}건`;
+      document.getElementById('totalCountSub').textContent = `${accName} · 총 ${withBal.length}건`;
       document.getElementById('totalIncomeSub').textContent = `누적 ${formatWon(totalIncome)}`;
       document.getElementById('totalExpenseSub').textContent = `누적 ${formatWon(totalExpense)}`;
 
-      const selMonth = document.getElementById('filterMonth').value;
-      if (selMonth === 'all') {
+      const selPeriod = document.getElementById('filterMonth').value;
+      if (selPeriod === 'all') {
         document.getElementById('selectedMonthIncomeLabel').textContent = '전체 수입';
         document.getElementById('selectedMonthExpenseLabel').textContent = '전체 지출';
         document.getElementById('selectedMonthIncome').textContent = formatWon(totalIncome);
         document.getElementById('selectedMonthExpense').textContent = formatWon(totalExpense);
       } else {
-        const monthLabel = selMonth.replace('-', '년 ') + '월';
-        const monthTxs = withBal.filter(t => t.date.startsWith(selMonth));
-        const mIncome = monthTxs.filter(t => t.type === 'income').reduce((s, t) => s + t.amount, 0);
-        const mExpense = monthTxs.filter(t => t.type === 'expense').reduce((s, t) => s + t.amount, 0);
+        const label = selPeriod.includes('-Q')
+          ? selPeriod.replace('-Q', '년 ') + '분기'
+          : selPeriod.replace('-', '년 ') + '월';
+        const periodTxs = withBal.filter(t => matchesPeriodFilter(t.date, selPeriod));
+        const mIncome = periodTxs.filter(t => t.type === 'income').reduce((s, t) => s + t.amount, 0);
+        const mExpense = periodTxs.filter(t => t.type === 'expense').reduce((s, t) => s + t.amount, 0);
 
-        document.getElementById('selectedMonthIncomeLabel').textContent = `${monthLabel} 수입`;
-        document.getElementById('selectedMonthExpenseLabel').textContent = `${monthLabel} 지출`;
+        document.getElementById('selectedMonthIncomeLabel').textContent = `${label} 수입`;
+        document.getElementById('selectedMonthExpenseLabel').textContent = `${label} 지출`;
         document.getElementById('selectedMonthIncome').textContent = formatWon(mIncome);
         document.getElementById('selectedMonthExpense').textContent = formatWon(mExpense);
       }
     }
 
+    function renderPaymentBadgeHtml(tx) {
+      const label = PAYMENT_LABELS[tx.paymentMethod] || '구매카드';
+      let cls = 'pm-badge';
+      let extra = '';
+      if (tx.paymentMethod === 'personal') {
+        if (tx.settled === 'Y') {
+          cls += ' personal-settled';
+          extra = ' · 정산완료';
+        } else {
+          cls += ' personal-unsettled';
+          const left = getPersonalDaysLeft(tx.date);
+          extra = left < 0 ? ` · ${Math.abs(left)}일 초과!` : ` · D-${left}`;
+        }
+      } else if (tx.paymentMethod === 'cash') {
+        cls += ' cash';
+      }
+      const proofSub = tx.proofNote ? `<div class="tx-memo-sub">${escapeHtml(tx.proofNote)}</div>` : '';
+      return `<span class="${cls}">${label}${extra}</span>${proofSub}`;
+    }
+
     function renderLedger() {
-      const selMonth = document.getElementById('filterMonth').value;
+      const selPeriod = document.getElementById('filterMonth').value;
       const selType = document.getElementById('filterType').value;
-      const sortOrder = document.getElementById('sortOrder') ? document.getElementById('sortOrder').value : 'desc';
-      const receiptOnly = document.getElementById('filterReceiptOnly') ? document.getElementById('filterReceiptOnly').checked : false;
+      const sortOrder = (isAdmin && document.getElementById('sortOrder')) ? document.getElementById('sortOrder').value : 'desc';
+      const receiptOnly = (isAdmin && document.getElementById('filterReceiptOnly')) ? document.getElementById('filterReceiptOnly').checked : false;
+      const unsettledOnly = (isAdmin && document.getElementById('filterUnsettledOnly')) ? document.getElementById('filterUnsettledOnly').checked : false;
       const q = document.getElementById('searchQuery').value.trim().toLowerCase();
 
       const ordered = getSortedWithRunningBalance();
       const withBal = sortOrder === 'asc' ? ordered : ordered.reverse();
       const filtered = withBal.filter(tx => {
-        if (selMonth !== 'all' && !tx.date.startsWith(selMonth)) return false;
+        if (!matchesPeriodFilter(tx.date, selPeriod)) return false;
         if (selType !== 'all' && tx.type !== selType) return false;
         if (receiptOnly && !tx.receipt) return false;
+        if (unsettledOnly && !(tx.paymentMethod === 'personal' && tx.settled !== 'Y')) return false;
         if (q) {
-          const text = `${tx.title} ${tx.category} ${tx.memo || ''}`.toLowerCase();
+          const text = `${tx.code || ''} ${tx.title} ${tx.category} ${tx.memo || ''} ${tx.accountLabel || ''}`.toLowerCase();
           if (!text.includes(q)) return false;
         }
         return true;
       });
+
+      const titleEl = document.getElementById('ledgerCardTitle');
+      if (titleEl) {
+        titleEl.textContent = currentAccount === 'separate' ? '별도 계좌(MT·행사) 사용 내역' : '수입·지출 사용 내역';
+      }
 
       const fIncome = filtered.filter(t => t.type === 'income').reduce((s, t) => s + t.amount, 0);
       const fExpense = filtered.filter(t => t.type === 'expense').reduce((s, t) => s + t.amount, 0);
@@ -2085,33 +2792,49 @@
         return;
       }
 
-      tbody.innerHTML = filtered.map(tx => `
+      tbody.innerHTML = filtered.map(tx => {
+        const codeHtml = tx.code ? `<span class="code-tag">${escapeHtml(tx.code)}</span>` : '';
+        const accTag = (tx.account === 'separate' && tx.accountLabel)
+          ? `<span class="pm-badge" style="margin-right:4px;">${escapeHtml(tx.accountLabel)}</span>`
+          : '';
+        const settleBtn = (tx.paymentMethod === 'personal' && tx.settled !== 'Y')
+          ? `<button type="button" class="small primary" onclick="quickSettleTx('${tx.id}')">정산완료</button> `
+          : '';
+        return `
         <tr>
-          <td>${tx.date}</td>
+          <td style="white-space:nowrap;">${tx.date}</td>
           <td><span class="badge ${tx.type === 'income' ? 'badge-income' : 'badge-expense'}">${tx.type === 'income' ? '수입' : '지출'}</span></td>
-          <td><span class="badge badge-cat">${escapeHtml(tx.category)}</span></td>
-          <td>${escapeHtml(tx.title)}</td>
-          <td class="num ${tx.type === 'income' ? 'text-income' : 'text-expense'}" style="font-weight:700;">
+          <td>${codeHtml}<span class="badge badge-cat">${escapeHtml(tx.category)}</span></td>
+          <td>
+            <div class="tx-title-main">${accTag}${escapeHtml(tx.title)}</div>
+            ${tx.memo ? `<div class="tx-memo-sub">${escapeHtml(tx.memo)}</div>` : ''}
+          </td>
+          <td class="num ${tx.type === 'income' ? 'text-income' : 'text-expense'}" style="font-weight:700; white-space:nowrap;">
             ${tx.type === 'income' ? '+' : '-'}${formatWon(tx.amount)}
           </td>
-          <td class="num" style="font-weight:600;">${formatWon(tx.runningBalance)}</td>
+          <td class="num" style="font-weight:600; white-space:nowrap;">${formatWon(tx.runningBalance)}</td>
           <td>
             ${tx.receipt
               ? `<button type="button" class="receipt-btn" onclick="openReceiptByTxId('${tx.id}')">영수증</button>`
               : `<span style="color:#cbd5e1; font-size:0.78rem;">-</span>`}
           </td>
-          <td style="color:var(--text-muted);">${escapeHtml(tx.memo || '-')}</td>
-          <td class="admin-only">
-            <button type="button" class="small" onclick="editTx('${tx.id}')">수정</button>
+          <td class="admin-only">${renderPaymentBadgeHtml(tx)}</td>
+          <td class="admin-only" style="white-space:nowrap;">
+            ${settleBtn}<button type="button" class="small" onclick="editTx('${tx.id}')">수정</button>
             <button type="button" class="small danger" onclick="deleteTx('${tx.id}')">삭제</button>
           </td>
         </tr>
-      `).join('');
+      `;}).join('');
 
-      mobileList.innerHTML = filtered.map(tx => `
+      mobileList.innerHTML = filtered.map(tx => {
+        const codeHtml = tx.code ? `<span class="code-tag">${escapeHtml(tx.code)}</span>` : '';
+        const settleBtn = (isAdmin && tx.paymentMethod === 'personal' && tx.settled !== 'Y')
+          ? `<button type="button" class="small primary" onclick="quickSettleTx('${tx.id}')">정산완료</button>`
+          : '';
+        return `
         <div class="mobile-tx-card">
           <div class="mobile-tx-top">
-            <span>${tx.date} · <span class="badge badge-cat">${escapeHtml(tx.category)}</span></span>
+            <span>${tx.date} · ${codeHtml}<span class="badge badge-cat">${escapeHtml(tx.category)}</span></span>
             <span class="badge ${tx.type === 'income' ? 'badge-income' : 'badge-expense'}">${tx.type === 'income' ? '수입' : '지출'}</span>
           </div>
           <div class="mobile-tx-main">
@@ -2124,14 +2847,16 @@
             <span>${escapeHtml(tx.memo || '')}</span>
             <span>잔액 ${formatWon(tx.runningBalance)}</span>
           </div>
+          ${isAdmin ? `<div style="margin-top:6px;">${renderPaymentBadgeHtml(tx)}</div>` : ''}
           ${(tx.receipt || isAdmin) ? `
             <div style="display:flex; gap:6px; justify-content:flex-end; align-items:center; margin-top:8px;">
               ${tx.receipt ? `<button type="button" class="receipt-btn" onclick="openReceiptByTxId('${tx.id}')">영수증 보기</button>` : ''}
+              ${settleBtn}
               ${isAdmin ? `<button type="button" class="small" onclick="editTx('${tx.id}')">수정</button><button type="button" class="small danger" onclick="deleteTx('${tx.id}')">삭제</button>` : ''}
             </div>
           ` : ''}
         </div>
-      `).join('');
+      `;}).join('');
     }
 
     function populateStatsYears(withBal) {
@@ -2267,11 +2992,251 @@
       }).join('');
     }
 
+
+    // =========================================================================
+    // 결산안 · 감사 대비 탭 로직 (관리자 전용)
+    // =========================================================================
+    function getAuditFilteredTxs() {
+      const year = document.getElementById('auditYear').value || String(new Date().getFullYear());
+      const period = document.getElementById('auditPeriod').value || 'Q1';
+      const acc = document.getElementById('auditAccount').value || 'main';
+      const allAccTxs = getSortedWithRunningBalance(acc);
+
+      const rangeMap = {
+        Q1: [1, 2], Q2: [3, 6], Q3: [7, 8], Q4: [9, 12],
+        H1: [1, 6], H2: [7, 12], ALL: [1, 12]
+      };
+      const [mStart, mEnd] = rangeMap[period] || [1, 12];
+      const filtered = allAccTxs.filter(t => {
+        if (!t.date.startsWith(year + '-')) return false;
+        const m = Number(t.date.slice(5, 7));
+        return m >= mStart && m <= mEnd;
+      });
+      return { year, period, acc, mStart, mEnd, list: filtered };
+    }
+
+    function populateAuditYears() {
+      const sel = document.getElementById('auditYear');
+      if (!sel) return;
+      const prev = sel.value;
+      const curY = String(new Date().getFullYear());
+      const ys = Array.from(new Set([...transactions.map(t => normalizeDate(t.date).slice(0, 4)).filter(y => /^\d{4}$/.test(y)), curY])).sort().reverse();
+      sel.innerHTML = ys.map(y => `<option value="${y}">${y}년</option>`).join('');
+      if (prev && ys.includes(prev)) sel.value = prev;
+    }
+
+    function getCodeGroupName(tx) {
+      const c = String(tx.code || '');
+      const first = c.charAt(0);
+      if (tx.type === 'income') {
+        if (first === '1') return '100 학생회비';
+        if (first === '2') return '200 이월금';
+        if (first === '3') return '300 사업수익';
+        if (first === '4') return '400 기타수익';
+        if (tx.category.includes('학생회비')) return '100 학생회비';
+        if (tx.category.includes('이월금')) return '200 이월금';
+        if (tx.category.includes('사업수익') || tx.category.includes('참가비')) return '300 사업수익';
+        return '400 기타수익';
+      } else {
+        if (first === '5') return '500 운영비';
+        if (first === '6') return '600 정기사업비';
+        if (first === '7') return '700 비정기사업비';
+        if (first === '8') return '800 기타비용';
+        if (first === '9') return '900 예비비';
+        if (tx.category.includes('운영비')) return '500 운영비';
+        if (tx.category.includes('비정기') || tx.category.includes('행사') || tx.category.includes('간식')) return '700 비정기사업비';
+        if (tx.category.includes('정기')) return '600 정기사업비';
+        if (tx.category.includes('예비비')) return '900 예비비';
+        return '800 기타비용';
+      }
+    }
+
+    function renderAuditTab() {
+      if (!isAdmin) return;
+      populateAuditYears();
+      const { year, period, acc, mStart, mEnd, list } = getAuditFilteredTxs();
+      const accLabel = acc === 'separate' ? '별도 계좌 (MT·행사)' : '학생회비 계좌';
+      document.getElementById('auditPeriodMeta').textContent = `${year}년 ${mStart}월~${mEnd}월 · ${accLabel}`;
+
+      const totalIn = list.filter(t => t.type === 'income').reduce((s, t) => s + t.amount, 0);
+      const totalOut = list.filter(t => t.type === 'expense').reduce((s, t) => s + t.amount, 0);
+      const missingReceipt = list.filter(t => t.type === 'expense' && !t.receipt).length;
+      const missingCode = list.filter(t => !t.code || !/^\d{3}$/.test(t.code)).length;
+      const unsettled = list.filter(t => t.type === 'expense' && t.paymentMethod === 'personal' && t.settled !== 'Y').length;
+
+      document.getElementById('auditKpiGrid').innerHTML = `
+        <div class="audit-kpi">
+          <div class="k-label">기간 내 총 거래</div>
+          <div class="k-val">${list.length}건</div>
+        </div>
+        <div class="audit-kpi">
+          <div class="k-label">영수증 미첨부 (지출)</div>
+          <div class="k-val" style="color:${missingReceipt ? 'var(--expense)' : 'var(--income)'};">${missingReceipt}건</div>
+        </div>
+        <div class="audit-kpi">
+          <div class="k-label">3자리 분류코드 미입력</div>
+          <div class="k-val" style="color:${missingCode ? '#c2410c' : 'var(--income)'};">${missingCode}건</div>
+        </div>
+        <div class="audit-kpi">
+          <div class="k-label">개인카드 미정산</div>
+          <div class="k-val" style="color:${unsettled ? 'var(--expense)' : 'var(--income)'};">${unsettled}건</div>
+        </div>
+      `;
+
+      // 1. 세입·세출 요약
+      const groups = [
+        { type: 'income', name: '100 학생회비' },
+        { type: 'income', name: '200 이월금' },
+        { type: 'income', name: '300 사업수익' },
+        { type: 'income', name: '400 기타수익' },
+        { type: 'expense', name: '500 운영비' },
+        { type: 'expense', name: '600 정기사업비' },
+        { type: 'expense', name: '700 비정기사업비' },
+        { type: 'expense', name: '800 기타비용' },
+        { type: 'expense', name: '900 예비비' }
+      ];
+
+      const summaryRows = groups.map(g => {
+        const items = list.filter(t => t.type === g.type && getCodeGroupName(t) === g.name);
+        const sum = items.reduce((s, t) => s + t.amount, 0);
+        return `
+          <tr>
+            <td><span class="badge ${g.type === 'income' ? 'badge-income' : 'badge-expense'}">${g.type === 'income' ? '세입' : '세출'}</span></td>
+            <td><strong>${g.name}</strong></td>
+            <td class="num">${items.length}건</td>
+            <td class="num ${g.type === 'income' ? 'text-income' : 'text-expense'}" style="font-weight:700;">${formatWon(sum)}</td>
+          </tr>
+        `;
+      }).join('');
+
+      document.getElementById('auditSummaryBody').innerHTML = summaryRows + `
+        <tr style="background:#f8fafc; font-weight:800;">
+          <td colspan="2">기간 합계 (세입 ${formatWon(totalIn)} / 세출 ${formatWon(totalOut)})</td>
+          <td class="num">${list.length}건</td>
+          <td class="num text-primary">순수지 ${formatWon(totalIn - totalOut)}</td>
+        </tr>
+      `;
+
+      // 2. 세부 결산내역
+      const detailBody = document.getElementById('auditDetailBody');
+      if (list.length === 0) {
+        detailBody.innerHTML = `<tr><td colspan="10" class="empty-state">선택한 기간에 해당하는 내역이 없습니다.</td></tr>`;
+      } else {
+        detailBody.innerHTML = list.map((t, idx) => `
+          <tr>
+            <td>${idx + 1}</td>
+            <td style="white-space:nowrap;">${t.date}</td>
+            <td>${t.code ? `<span class="code-tag">${escapeHtml(t.code)}</span>` : '<span style="color:#c2410c;">미입력</span>'}</td>
+            <td>${t.type === 'income' ? '세입' : '세출'}</td>
+            <td>${escapeHtml(t.category)}</td>
+            <td>${escapeHtml(t.title)}</td>
+            <td class="num text-income">${t.type === 'income' ? formatWon(t.amount) : '-'}</td>
+            <td class="num text-expense">${t.type === 'expense' ? formatWon(t.amount) : '-'}</td>
+            <td class="num" style="font-weight:700;">${formatWon(t.runningBalance)}</td>
+            <td style="color:var(--text-muted);">${escapeHtml(t.memo || '-')}</td>
+          </tr>
+        `).join('');
+      }
+
+      renderAuditChecklist();
+    }
+
+    function renderAuditChecklist() {
+      const wrap = document.getElementById('auditChecklistWrap');
+      if (!wrap) return;
+      let saved = {};
+      try { saved = JSON.parse(localStorage.getItem(AUDIT_CHECK_KEY) || '{}'); } catch (e) {}
+      wrap.innerHTML = AUDIT_CHECKLIST_ITEMS.map((text, idx) => {
+        const checked = !!saved[idx];
+        return `
+          <label class="audit-check-item ${checked ? 'checked' : ''}">
+            <input type="checkbox" ${checked ? 'checked' : ''} onchange="toggleAuditCheck(${idx}, this.checked)" />
+            <span>${text}</span>
+          </label>
+        `;
+      }).join('');
+    }
+
+    function toggleAuditCheck(idx, val) {
+      let saved = {};
+      try { saved = JSON.parse(localStorage.getItem(AUDIT_CHECK_KEY) || '{}'); } catch (e) {}
+      saved[idx] = val;
+      localStorage.setItem(AUDIT_CHECK_KEY, JSON.stringify(saved));
+      renderAuditChecklist();
+    }
+
+    function resetAuditChecklist() {
+      localStorage.removeItem(AUDIT_CHECK_KEY);
+      renderAuditChecklist();
+      showToast('감사 체크리스트가 초기화되었습니다.');
+    }
+
+    function copyAuditTSV() {
+      const { list } = getAuditFilteredTxs();
+      if (list.length === 0) { alert('복사할 결산 내역이 없습니다.'); return; }
+      const header = ['No', '일시', '코드', '구분', '세부내역', '거래명', '수입', '지출', '잔액', '비고'];
+      const rows = list.map((t, idx) => [
+        idx + 1,
+        t.date,
+        t.code || '',
+        t.type === 'income' ? '세입' : '세출',
+        t.category,
+        t.title,
+        t.type === 'income' ? t.amount : '',
+        t.type === 'expense' ? t.amount : '',
+        t.runningBalance,
+        t.memo || ''
+      ]);
+      const tsv = [header, ...rows].map(r => r.join('\t')).join('\n');
+      navigator.clipboard.writeText(tsv).then(() => {
+        showToast('한글/엑셀에 바로 붙여넣을 수 있게 복사했습니다!');
+      }).catch(() => {
+        alert('클립보드 복사에 실패했습니다. CSV 저장을 이용해 주세요.');
+      });
+    }
+
+    function exportAuditCSV() {
+      const { year, period, acc, list } = getAuditFilteredTxs();
+      if (list.length === 0) { alert('내보낼 결산 내역이 없습니다.'); return; }
+      const header = ['No', '일시', '코드', '구분', '세부내역', '거래명', '수입', '지출', '잔액', '결제수단', '정산여부', '증빙유형', '영수증URL', '비고'];
+      const rows = list.map((t, idx) => [
+        idx + 1, t.date, t.code || '',
+        t.type === 'income' ? '세입' : '세출',
+        t.category, t.title,
+        t.type === 'income' ? t.amount : 0,
+        t.type === 'expense' ? t.amount : 0,
+        t.runningBalance,
+        PAYMENT_LABELS[t.paymentMethod] || '구매카드',
+        t.settled === 'Y' ? '완료' : '미정산',
+        t.proofNote || '',
+        t.receipt && t.receipt.startsWith('http') ? t.receipt : (t.receipt ? '첨부됨' : ''),
+        t.memo || ''
+      ]);
+      const csv = [header, ...rows]
+        .map(row => row.map(v => `"${String(v).replace(/"/g, '""')}"`).join(','))
+        .join('\r\n');
+      const blob = new Blob(['\uFEFF' + csv], { type: 'text/csv;charset=utf-8;' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `첨융_제1대ON_결산안_${year}_${period}_${acc}.csv`;
+      a.click();
+      URL.revokeObjectURL(url);
+      showToast('감사 제출용 결산 CSV가 저장되었습니다.');
+    }
+
     function renderAll() {
+      updateAccountBarVisibility();
       populateMonthFilter();
       renderSummaryCards();
       renderLedger();
       renderMonthlyStats();
+      if (isAdmin) {
+        renderAdminAlerts();
+        if (document.getElementById('tab-audit').classList.contains('active')) {
+          renderAuditTab();
+        }
+      }
     }
 
     // 행사 차수 동적 정산 계산기
@@ -2777,14 +3742,19 @@
         return;
       }
       const withBal = getSortedWithRunningBalance();
-      const header = ['날짜', '구분', '분류', '내용', '금액', '누적잔액', '영수증URL', '비고'];
+      const header = ['계좌', '날짜', '분류코드', '구분', '분류', '내용', '금액', '누적잔액', '결제수단', '정산여부', '증빙유형', '영수증URL', '비고'];
       const rows = withBal.map(t => [
+        t.account === 'separate' ? ('별도계좌:' + (t.accountLabel || '행사')) : '학생회비계좌',
         t.date,
+        t.code || '',
         t.type === 'income' ? '수입' : '지출',
         t.category,
         t.title,
         t.type === 'income' ? t.amount : -t.amount,
         t.runningBalance,
+        PAYMENT_LABELS[t.paymentMethod] || '구매카드',
+        t.settled === 'Y' ? '완료' : '미정산',
+        t.proofNote || '',
         t.receipt && t.receipt.startsWith('http') ? t.receipt : (t.receipt ? '첨부됨(로컬)' : ''),
         t.memo || ''
       ]);
